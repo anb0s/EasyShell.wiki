@@ -1,6 +1,6 @@
 # Windows Administrator Terminal
 ## Command Prompt
-### Create a new command for cmd admin terminal: `powershell.exe "Start-Process cmd -Verb RunAs"`
+### Create a new command for `Command Prompt as Admin` terminal
 - go to menu `Window -> Preferences -> EasyShell -> (2) Command`
 - enter `prompt` in the search field
 - select `Command Prompt` and use `Copy...` button
@@ -20,7 +20,7 @@
 - accept with `OK`
 
 ## Powershell Prompt
-### Create a new command for powershell admin terminal: `powershell.exe "Start-Process powershell -Verb RunAs"`
+### Create a new command for `PowerShell as Admin` terminal
 - go to menu `Window -> Preferences -> EasyShell -> (2) Command`
 - enter `powershell` in the search field
 - select `PowerShell` and use `Copy...` button
