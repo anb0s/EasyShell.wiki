@@ -57,7 +57,7 @@ Open EasyShell preferences go to `(2) Command` and add new command:
 
 Category `Open`
 Name: `Windows Terminal`
-Command: `wt -d ${easyshell:container_loc}`
+Command: `wt new-tab -d "${easyshell:container_loc}" --title "${easyshell:project_name}"`
 Press `OK `and then `Apply and Close` (because of reloading command issues => will fix this later)
 
 Reopen EasyShell preferences go to `(1) Menu` and create new menu and select new command:
