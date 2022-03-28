@@ -1,5 +1,8 @@
-# Open Terminal
+# Windows Terminal App
+
+## Open Terminal
 See: https://docs.microsoft.com/de-de/windows/terminal/command-line-arguments?tabs=windows
+
 ## Create a new command for `Windows Terminal`
 Open EasyShell preferences go to `(2) Command` and add new command:
 
