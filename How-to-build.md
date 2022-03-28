@@ -1,3 +1,5 @@
+# How to build
+
 ## Dependencies
 * Eclipse IDE for Eclipse Committers, see `https://www.eclipse.org/downloads/packages/release/2022-03/r/eclipse-ide-eclipse-committers`
 * Maven: just install  the m2e plugin, see https://www.eclipse.org/m2e
